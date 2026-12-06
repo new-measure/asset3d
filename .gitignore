@@ -1,0 +1,14 @@
+# Local Harbor job outputs and trial logs
+jobs/
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.DS_Store
+
+# Local preview renders and secrets
+previews/
+.env
+.env.*

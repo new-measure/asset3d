@@ -1,0 +1,50 @@
+schema_version = "1.4"
+[[artifacts]]
+source = "/workspace/env.py"
+exclude = []
+
+[task]
+name = "abhishek203/metaworld-drawer-open"
+version = "1.0.0"
+description = "Build a MuJoCo tabletop cabinet and sliding drawer simulation around a provided Sawyer arm, verified via behavioral equivalence against Meta-World drawer-open-v3."
+keywords = [ "mujoco", "robotics", "simulation", "manipulation", "metaworld",]
+[[task.authors]]
+name = "Abhishek"
+email = "abhishek@newmeasure.ai"
+
+[metadata]
+author_name = "New Measure"
+author_email = "team@newmeasure.ai"
+difficulty = "hard"
+category = "robotics-simulation"
+tags = [ "mujoco", "metaworld", "oracle-equivalence", "manipulation", "sawyer",]
+expert_time_estimate_min = 25.0
+junior_time_estimate_min = 60.0
+
+[verifier]
+network_mode = "public"
+timeout_sec = 300.0
+environment_mode = "separate"
+collect = []
+
+[verifier.env]
+
+[agent]
+network_mode = "no-network"
+timeout_sec = 900.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+gpus = 0
+mcp_servers = []
+
+[environment.env]
+MUJOCO_GL = "osmesa"
+
+[solution.env]
+MUJOCO_GL = "osmesa"

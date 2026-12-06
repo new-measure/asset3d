@@ -1,0 +1,22 @@
+# Dataset manifest for abhishek203/asset3d
+# Add tasks using: harbor dataset add <org>/<name>
+# Publish using: harbor publish
+
+[dataset]
+name = "abhishek203/asset3d"
+version = "1.0.0"
+description = "asset3d: Behavioral-equivalence benchmark for evaluating AI coding agents building physically accurate 3D MuJoCo robotics simulations."
+keywords = [ "mujoco", "robotics", "simulation", "manipulation", "3d",]
+[[dataset.authors]]
+name = "Abhishek"
+email = "abhishek@newmeasure.ai"
+
+
+[[tasks]]
+name = "abhishek203/metaworld-drawer-open"
+digest = "sha256:288370df2edfbabb3344e930af502085fdaac6a7dc97fbe378db6cec9f31e369"
+
+[[tasks]]
+name = "abhishek203/metaworld-peg-insert-side"
+digest = "sha256:7cbbcd5aa2bdf0007d9cb950e7210eb6eb6e24346862ece642762ed89582e21e"
+
