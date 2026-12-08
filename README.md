@@ -38,6 +38,7 @@ A task receives a score of **`1.0`** only if **all** checks pass; otherwise it r
 | --- | --- | --- | --- |
 | [`metaworld-drawer-open`](tasks/metaworld-drawer-open/README.md) | 1-DoF prismatic sliding drawer + cabinet + hookable handle (bidirectional open/close, damping, cavity probes) | 10 | Tier 1 baseline (Meta-World oracle) |
 | [`metaworld-peg-insert-side`](tasks/metaworld-peg-insert-side/README.md) | Free 6-DoF peg grasp, carry, and horizontal insertion into a tight-clearance hollow block | 9 | Tier 2 baseline (Meta-World oracle) |
+| [`reassemble-round-peg-insert`](tasks/reassemble-round-peg-insert/README.md) | Franka Panda NIST Round Peg #4 vertical pick-and-insert from real wrist/external photos | 9 | Real-to-Sim (REASSEMBLE teleop trajectories, no sim oracle) |
 
 ---
 
